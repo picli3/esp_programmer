@@ -5,6 +5,8 @@
 ---
 # ESP32 Prog Lite
 
+**[Buy the assembled ESP32 Prog Lite on Elecrow](https://www.elecrow.com/esp32-prog-lite.html)**
+
 This module was designed to optimize the programming of ESP32 devices in production environments. It emerged as a solution to a common problem: the need to efficiently and cost-effectively program electronic products that don't require a USB port for final operation.
 
 |             |                 |
